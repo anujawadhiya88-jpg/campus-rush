@@ -1,0 +1,6 @@
+{
+  "name": "Campus Rush",
+  "description": "Vibrant 2D cartoon bike runner game from home to Gyan Ganga College of Excellence with police chases, thugs, stray animals, traffic jams, power-ups, and custom riders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

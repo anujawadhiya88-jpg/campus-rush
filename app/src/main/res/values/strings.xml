@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Campus Rush</string>
+    <string name="tagline">House to Gyan Ganga College of Excellence</string>
+    <string name="btn_play">RACE TO COLLEGE</string>
+    <string name="btn_endless">ENDLESS RUSH</string>
+    <string name="btn_garage">GARAGE</string>
+    <string name="btn_route_map">ROUTE MAP</string>
+    <string name="btn_open_maps">Open in Google Maps</string>
+    <string name="btn_retry">RIDE AGAIN</string>
+    <string name="btn_home">HOME</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="cd_coin_icon">Campus Coins</string>
+    <string name="cd_horn_button">Honk Bike Horn</string>
+    <string name="cd_boost_button">Activate Chai Nitro Boost</string>
+    <string name="cd_jump_button">Bunny Hop Jump</string>
+    <string name="cd_steer_left">Steer Left</string>
+    <string name="cd_steer_right">Steer Right</string>
+    <string name="cd_pause">Pause Game</string>
+    <string name="cd_sound_toggle">Toggle Sound Effects</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_hero_banner">Student riding a motorbike toward Gyan Ganga College of Excellence</string>
+    <string name="cd_victory_banner">Grand entrance gate of Gyan Ganga College of Excellence with cheering students</string>
+    <string name="cd_route_map">Cartoon route map from Home to Gyan Ganga College of Excellence</string>
+    <string name="cd_rider_preview">Live animated preview of your customized student and motorbike</string>
+    <string name="label_college_name">Gyan Ganga College of Excellence</string>
+    <string name="maps_not_found">No maps app found on this device.</string>
+    <string name="cd_key_icon">Revival Keys</string>
+    <string name="cd_rotate_screen">Rotate Screen</string>
+    <string name="cd_nitro_button">Ignite Nitro Overdrive</string>
+    <string name="btn_revive_key">REVIVE (1 KEY)</string>
+    <string name="btn_get_keys">GET KEYS</string>
+    <string name="btn_skip_revive">END RUN</string>
+</resources>
